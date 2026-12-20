@@ -4,5 +4,5 @@ void kernel_main(void){
 	video_memory[1] = 0x0F45;
 	video_memory[2] = 0x0F4C;
 	video_memory[3] = 0x0F4C;
-	video_memory[4] = 0x0F4F;
+	video_memory[4] = 0x0F58;
 }
